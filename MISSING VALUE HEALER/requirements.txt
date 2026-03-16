@@ -1,0 +1,5 @@
+USER MUST INSTALL THESE LIBRARIES
+
+pandas
+numpy
+matplotlib
